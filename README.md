@@ -1,16 +1,24 @@
-## Hi there 👋
+# Nexarv
 
-<!--
-**nexarv/nexarv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building practical software, AI systems, and developer tools.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI Applications
+- Backend Systems
+- Cloud Infrastructure
+- Automation
+- Developer Tooling
+
+## Principles
+
+- Simplicity over complexity
+- Reliability over hype
+- Continuous learning
+- Long-term thinking
+
+## Links
+
+Website: https://nexarv.dev
+
+Contact: hello@nexarv.dev
